@@ -1,167 +1,326 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=220&section=header&text=Ari%20Eka%20Prianda&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Information%20Technology%20Graduate%20%7C%20Web%20Developer&descAlignY=58&descSize=18" alt="Header Banner" />
+# ARI EKA PRIANDA
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Information+Technology+Graduate;Web+Developer+%26+Software+Engineer;Mobile+%7C+Backend+%7C+Information+Systems;Learn+%E2%86%92+Build+%E2%86%92+Improve&font=Fira%20Code&center=true&width=700&height=52&duration=3000&pause=1000&color=60A5FA&vCenter=true" alt="Typing SVG" />
+### Backend Developer / Fullstack Developer
+
+**CODE · BUILD · DEPLOY · IMPROVE**
+
+Backend Development & Web Systems
+
+Bogor, Indonesia · Information Technology Graduate · GPA 3.63
 
 <br/>
 
-<a href="#about-me">About</a> &nbsp;•&nbsp;
-<a href="#focus-areas">Focus Areas</a> &nbsp;•&nbsp;
-<a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
-<a href="#featured-projects">Projects</a> &nbsp;•&nbsp;
-<a href="#github-statistics">Statistics</a> &nbsp;•&nbsp;
-<a href="#get-in-touch">Contact</a>
+<a href="https://arieka-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://github.com/ariekakagerou">
+  <img src="https://img.shields.io/badge/GITHUB-1E293B?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ari-eka-prianda-78714232a/">
+  <img src="https://img.shields.io/badge/LINKEDIN-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:ariekaprianda@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=2&section=header" width="100%" />
 
 </div>
 
+## 01. About Me
+
+Hi, I'm **Ari Eka Prianda**, an Information Technology graduate from Universitas Binaniaga Indonesia with a GPA of **3.63**.
+
+I focus on **Backend Development and Web Systems**, with experience developing RESTful APIs, managing relational databases, and integrating application modules using Node.js, Express.js, and ASP.NET Core.
+
+I also work with React, Next.js, TypeScript, Python/FastAPI, and other technologies through academic, collaborative, and personal projects.
+
+I value structured development, input validation, modular code, and continuous learning.
+
+> Learn → Build → Improve → Repeat
+
 ---
 
-## About Me
-
-Hi, I'm **Ari Eka Prianda**, an **Information Technology graduate** who enjoys turning ideas into practical digital solutions. My work centers on **Web Development**, **Information Systems**, and building applications that solve real-world problems.
-
-I enjoy learning new technologies, building useful projects, and continuously improving my development skills.
-
-> **Learn → Build → Improve → Repeat**
-
----
-
-## Focus Areas
+## 02. Development Focus
 
 | Area | Description |
 | :--- | :--- |
-| **Mobile Development** | Cross-platform mobile applications built with Flutter and Dart |
-| **Backend & APIs** | Backend services, REST APIs, and third-party API integrations |
-| **Web Applications** | Responsive and maintainable web apps and digital platforms |
-| **Information Systems** | Business process automation and system management solutions |
-
-### Currently
-
-- Building personal and collaborative web and mobile projects
-- Deepening my skills in backend architecture, APIs, and clean code
-- Open to collaboration on web and information system projects
-- Goal: improve software quality and contribute to more useful projects
-
-> Good documentation is just as important as good code.
+| Backend Development | Server-side logic, application architecture, and backend services |
+| RESTful API | API development, endpoint management, and system integration |
+| Database Management | Relational database design and data management |
+| Web Applications | Responsive and maintainable web application development |
+| System Integration | Connecting backend services with web and mobile applications |
 
 ---
 
-## Tech Stack
+## 03. Technical Skills
 
-<table>
-  <tr>
-    <td width="170"><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frameworks & Platforms</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=.net&logoColor=white" alt=".NET" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Web Fundamentals</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-  </tr>
-</table>
+Technologies are grouped according to my actual experience and development focus.
+
+### Core Skills — Primary Focus
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,mysql" />
+</p>
+
+| Technology | Focus |
+| :--- | :--- |
+| JavaScript | Application development |
+| Node.js | Backend runtime |
+| Express.js | Backend framework |
+| MySQL | Relational database |
+| RESTful API | API development |
+| Database Design | Relational database structure |
+
+### Experienced — Used in Projects
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,nextjs,ts,tailwind,python" />
+</p>
+
+- ASP.NET Core (.NET 9) / C#
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Python / FastAPI
+
+### Familiar — Basic Knowledge & Exploration
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,go" />
+</p>
+
+- PHP / Laravel
+- Go
+
+### Tools, Testing & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,figma" />
+</p>
+
+- Git & GitHub
+- Postman
+- JWT Authentication
+- Swagger / OpenAPI
+- Docker
+- Figma
 
 ---
 
-## Featured Projects
+## 04. Featured Projects
 
-### Mobile Applications
+A selection of academic, internship, collaborative, and personal development projects.
 
-| Repository | Description |
-| :--- | :--- |
-| [`jobcom`](https://github.com/ariekakagerou/jobcom) | Job-seeking mobile app with real-time chat |
-| [`authhub`](https://github.com/ariekakagerou/authhub) | Authentication-focused mobile project |
-| [`miracleChat`](https://github.com/ariekakagerou/miracleChat) | Chat application built with Flutter |
-| [`school_apps`](https://github.com/ariekakagerou/school_apps) | School-related mobile application |
-| [`sweettreatsapps`](https://github.com/ariekakagerou/sweettreatsapps) | Food and product mobile app |
+### 01 — SAADA Digital Archive
 
-### Web & Backend Services
+**Individual Thesis Project**
 
-| Repository | Description |
-| :--- | :--- |
-| [`saada-digital-archive`](https://github.com/ariekakagerou/saada-digital-archive) | Digital archive system built with TypeScript |
-| [`Bmdesa_backend`](https://github.com/ariekakagerou/Bmdesa_backend) | Backend for a village/system management app |
-| [`AuthHub-back-end`](https://github.com/ariekakagerou/AuthHub-back-end) | Backend service for AuthHub |
-| [`miracleChat-back-end`](https://github.com/ariekakagerou/miracleChat-back-end) | Backend for the MiracleChat app |
-| [`SweetTreatsApps-back-end-`](https://github.com/ariekakagerou/SweetTreatsApps-back-end-) | Backend for the SweetTreats app |
-| [`Youth-Tiger-Soccer-School-back-end-`](https://github.com/ariekakagerou/Youth-Tiger-Soccer-School-back-end-) | Soccer school management backend |
+A digital archive system designed to digitize alumni diploma records, reduce physical document damage, and improve structured document verification.
 
-### PHP / Laravel Systems
+**Personal Contribution:**
+- Developed backend REST API using ASP.NET Core (.NET 9).
+- Designed MySQL database schema using Entity Framework Core.
+- Developed Python FastAPI OCR services using OpenCV, Tesseract, and RapidFuzz.
+- Developed the frontend using Next.js and TypeScript.
+- Implemented text extraction and typo-tolerant alumni search.
 
-| Repository | Description |
-| :--- | :--- |
-| [`sistem_antrian_full`](https://github.com/ariekakagerou/sistem_antrian_full) | Queue management system |
-| [`sistem_antrian_be`](https://github.com/ariekakagerou/sistem_antrian_be) | Backend for the queue system |
-| [`sistem_antrian_bck`](https://github.com/ariekakagerou/sistem_antrian_bck) | Supporting backend for the queue app |
-| [`BNSP`](https://github.com/ariekakagerou/BNSP) | PHP-based project |
-| [`go-pasien-crud`](https://github.com/ariekakagerou/go-pasien-crud) | CRUD patient management app |
-| [`N0.1-sentai-Gozyuger-announcement-2`](https://github.com/ariekakagerou/N0.1-sentai-Gozyuger-announcement-2) | PHP-themed project |
+**Technology Stack:**
 
-### API, Enterprise & Other
+`ASP.NET Core` `C#` `MySQL` `EF Core` `Python` `FastAPI` `OCR` `Next.js` `TypeScript`
 
-| Repository | Description |
-| :--- | :--- |
-| [`sima_Bpjs_api`](https://github.com/ariekakagerou/sima_Bpjs_api) | API integration project using C# |
-| [`perpustakaan2`](https://github.com/ariekakagerou/perpustakaan2) | Library system built with Go |
-| [`Animatronik-Cat-Radar-Alarm`](https://github.com/ariekakagerou/Animatronik-Cat-Radar-Alarm) | Embedded project with C++ |
-| [`portofolio`](https://github.com/ariekakagerou/portofolio) | Portfolio website |
-| [`ai_ari_eka`](https://github.com/ariekakagerou/ai_ari_eka) | AI-related project |
-| [`H5-official-Store`](https://github.com/ariekakagerou/H5-official-Store) | H5-based storefront project |
+- [Live Demo](https://saada-digital-archive.vercel.app/)
+- [GitHub Repository](https://github.com/ariekakagerou/saada-digital-archive)
 
 ---
 
-## GitHub Statistics
+### 02 — SIMA-BPJS
+
+**Collaborative Backend REST API Project**
+
+A backend RESTful API for managing BPJS membership data, identity documents, healthcare facilities, claims, contribution payments, and user login activity.
+
+**Personal Contribution:**
+- Contributed to relational database design using MySQL and EF Core.
+- Developed and structured API controllers.
+- Implemented JWT Bearer authentication.
+- Worked with AspNetCoreRateLimit and Serilog.
+- Prepared API documentation using Swagger.
+
+**Technology Stack:**
+
+`C#` `ASP.NET Core (.NET 9)` `MySQL` `EF Core` `JWT` `Swagger` `Postman`
+
+- [Live Demo](https://sima-bpjs.vercel.app/)
+- [GitHub Repository](https://github.com/ariekakagerou/sima_Bpjs_api)
+
+---
+
+### 03 — Website Informasi Desa & BUMDESMART
+
+**Backend Developer Internship Project**
+
+Backend development for BUMDesa Semplak Barat, covering a village information website and the BUMDESMART e-commerce system.
+
+**Personal Contribution:**
+- Developed backend REST API using Node.js and Express.js.
+- Worked on relational database design with MySQL.
+- Contributed to 289 REST API endpoints and 46 database tables.
+- Tested API functionality using Postman.
+- Worked on BUMDESMART backend modules, including product catalog, cart, JWT authentication, and transaction workflows.
+
+**Technology Stack:**
+
+`Node.js` `Express.js` `MySQL` `REST API` `JWT` `Postman`
+
+- [BUMDesa Backend Repository](https://github.com/ariekakagerou/Bmdesa_backend)
+
+---
+
+### 04 — Youth Tiger Soccer School
+
+**Collaborative Fullstack Web Project**
+
+A soccer school management platform for organizing student records, coaches, training schedules, and player performance assessments.
+
+**Personal Contribution:**
+- Developed modular REST API using Node.js and Express.js.
+- Designed MySQL database tables.
+- Implemented JWT authentication.
+- Prepared API documentation using Swagger.
+- Integrated the backend with Vanilla JavaScript and Tailwind CSS.
+
+**Technology Stack:**
+
+`Node.js` `Express.js` `MySQL` `JWT` `Swagger` `JavaScript` `Tailwind CSS`
+
+- [Live Demo](https://kicksync-arena.vercel.app/)
+- [GitHub Repository](https://github.com/ariekakagerou/Youth-Tiger-Soccer-School-back-end-)
+
+---
+
+### 05 — H5-Revolution
+
+**Individual Frontend SPA Project**
+
+A Single Page Application that combines member profiles, event schedules, community information, and galleries in one responsive web platform.
+
+**Personal Contribution:**
+- Developed React SPA components and pages.
+- Configured navigation using React Router DOM.
+- Implemented responsive layouts using Tailwind CSS.
+- Built the project using Vite.
+- Deployed the application to Vercel.
+
+**Technology Stack:**
+
+`React 18` `Vite` `React Router` `Tailwind CSS` `JavaScript`
+
+- [Live Demo](https://h5-revolution.vercel.app/)
+- [GitHub Repository](https://github.com/ariekakagerou/H5-official-Store)
+
+---
+
+### More Projects
+
+| Repository | Description |
+| :--- | :--- |
+| [Jobcom](https://github.com/ariekakagerou/jobcom) | Job-seeking mobile application with real-time chat |
+| [AuthHub](https://github.com/ariekakagerou/AuthHub) | Mobile authentication project |
+| [AuthHub Backend](https://github.com/ariekakagerou/AuthHub-back-end) | Backend authentication service |
+| [MiracleChat](https://github.com/ariekakagerou/miracleChat) | Flutter chat application |
+| [MiracleChat Backend](https://github.com/ariekakagerou/miracleChat-back-end) | Chat application backend |
+| [School Apps](https://github.com/ariekakagerou/school_apps) | School-related mobile application |
+| [Sweet Treats](https://github.com/ariekakagerou/sweettreatsapps) | Food and product mobile application |
+| [Go Patient CRUD](https://github.com/ariekakagerou/go-pasien-crud) | Patient management CRUD application |
+| [Perpustakaan](https://github.com/ariekakagerou/perpustakaan2) | Library management system using Go |
+| [Sistem Antrian](https://github.com/ariekakagerou/sistem_antrian_full) | Queue management application |
+| [Animatronik Cat Radar Alarm](https://github.com/ariekakagerou/Animatronik-Cat-Radar-Alarm) | Embedded system project using C++ |
+
+[Explore All Repositories →](https://github.com/ariekakagerou?tab=repositories)
+
+---
+
+## 05. Work Experience
+
+### Backend Developer Intern
+
+**BUMDesa Semplak Barat**
+
+April 2025 – August 2025
+
+- Participated in backend development for a village information website.
+- Worked with Node.js, Express.js, and MySQL.
+- Developed and tested RESTful API endpoints.
+- Contributed to database structure and application integration.
+- Collaborated with the website and application development team.
+
+---
+
+## 06. Education & Certifications
+
+### Universitas Binaniaga Indonesia
+
+**Bachelor's Degree — Informatics Engineering**
+
+GPA: **3.63 / 4.00**
+
+### Certifications & Training
+
+- BNSP — Software Development Professional Competency Certification (Programming), 2026.
+- Cisco Networking Academy — CCNA: Introduction to Networks.
+
+---
+
+## 07. GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ariekakagerou&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ariekakagerou&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ariekakagerou&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
 
-<br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ariekakagerou&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img src="https://streak-stats.demolab.com?user=ariekakagerou&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=ariekakagerou&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
 ---
 
-## Get in Touch
+## 08. Contact
 
-I'm open to collaboration on web and information system projects. Feel free to reach out.
+I'm open to opportunities, collaboration, and continuous learning in backend development, web applications, and information systems.
 
-<p align="left">
-  <a href="https://github.com/ariekakagerou">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<p>
+  <a href="https://arieka-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ari-eka-prianda-78714232a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:ariekaprianda@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/ariekakagerou">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
+---
+
 <div align="center">
 
-<sub>Thanks for visiting my profile.</sub>
+**LEARN · BUILD · IMPROVE**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=100&section=footer" alt="Footer" />
+<sub>Thanks for visiting my GitHub profile.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=110&section=footer" width="100%" />
 
 </div>

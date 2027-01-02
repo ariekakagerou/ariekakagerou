@@ -50,22 +50,9 @@
 <a href="https://arieka-portfolio.vercel.app/?recruiter=1">
   <img src="https://img.shields.io/badge/RECRUITER%20VIEW-1769E0?style=for-the-badge" alt="Recruiter Mode" />
 </a>
-<a href="https://arieka-portfolio.vercel.app/assets/cv/CV-ARI%20EKA%20PRIANDA%20ENG%202.pdf">
-  <img src="https://img.shields.io/badge/CV%20(EN%20PDF)-E53935?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV EN" />
-</a>
-<a href="https://arieka-portfolio.vercel.app/assets/cv/Ari_Eka_Prianda_Resume%20ENG.pdf">
-  <img src="https://img.shields.io/badge/ATS%20RESUME-0D223F?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="ATS Resume EN" />
-</a>
 <a href="https://www.linkedin.com/in/ari-eka-prianda-78714232a/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://wa.me/6287775793725?text=Halo%20Ari%20Eka%20Prianda%2C%20saya%20melihat%20profil%20GitHub%20Anda%20dan%20tertarik%20untuk%20berdiskusi%20mengenai%20peluang%20kerja%20%2F%20proyek.">
-  <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
-<a href="mailto:ariekaprianda@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
 <br/><br/>
 
 <!-- Telemetry Stats Matrix Bar (Matches Hero Section 01) -->
@@ -115,11 +102,7 @@ I am an Informatics graduate from **Universitas Binaniaga Indonesia** (GPA **3.6
 
 > *"Learn → Build → Improve → Repeat"*
 
-- 📄 **Quick Resume Access:**
-  [CV (EN)](https://arieka-portfolio.vercel.app/assets/cv/CV-ARI%20EKA%20PRIANDA%20ENG%202.pdf) ·
-  [CV (ID)](https://arieka-portfolio.vercel.app/assets/cv/CV-ARI%20EKA%20PRIANDA%20IDN%202.pdf) ·
-  [ATS Resume (EN)](https://arieka-portfolio.vercel.app/assets/cv/Ari_Eka_Prianda_Resume%20ENG.pdf) ·
-  [ATS Resume (ID)](https://arieka-portfolio.vercel.app/assets/cv/Ari_Eka_Prianda_Resume_ID.pdf)
+- 📄 **Resume:** Available through the [Recruiter View](https://arieka-portfolio.vercel.app/?recruiter=1).
 
     </td>
     <td width="32%" align="center" valign="middle">
@@ -637,12 +620,6 @@ I'm open to backend development roles, fullstack web projects, RESTful API integ
 <a href="https://www.linkedin.com/in/ari-eka-prianda-78714232a/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://wa.me/6287775793725?text=Halo%20Ari%20Eka%20Prianda%2C%20saya%20tertarik%20dengan%20kualifikasi%20Backend%20%2F%20Fullstack%20Developer%20Anda.">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
-<a href="mailto:ariekaprianda@gmail.com">
-  <img src="https://img.shields.io/badge/ariekaprianda@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
 <a href="https://github.com/ariekakagerou">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
@@ -652,6 +629,8 @@ I'm open to backend development roles, fullstack web projects, RESTful API integ
 **`KEEP BUILDING · KEEP IMPROVING`**
 
 <sub>© 2026 Ari Eka Prianda — Structured Backend Engineering &amp; Modern Web Systems.</sub>
+
+<sub>For privacy and responsible disclosure guidance, see the <a href=".github/SECURITY.md">security policy</a>.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:070E1B,45:0B2A5B,80:1769E0,100:38BDF8&height=110&section=footer" />
